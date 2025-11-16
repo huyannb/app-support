@@ -1,2 +1,127 @@
-<h1>技术支持</h1>
-<p>如果您在使用过程中遇到问题，请联系开发者：test_dreamcard_01@163.com</p>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>技术支持 | Technical Support | テクニカルサポート</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        .language-tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+        .language-tab {
+            padding: 10px 20px;
+            background: none;
+            border: none;
+            border-bottom: 3px solid transparent;
+            cursor: pointer;
+            font-size: 16px;
+            color: #666;
+            transition: all 0.3s;
+        }
+        .language-tab:hover {
+            color: #3498db;
+        }
+        .language-tab.active {
+            color: #3498db;
+            border-bottom-color: #3498db;
+            font-weight: bold;
+        }
+        .language-content {
+            display: none;
+        }
+        .language-content.active {
+            display: block;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .contact-info {
+            background-color: #e8f4f8;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 30px;
+        }
+        .contact-info p {
+            margin: 10px 0;
+        }
+        .email-link {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .email-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="language-tabs">
+        <button class="language-tab active" onclick="switchLanguage('zh', this)">中文</button>
+        <button class="language-tab" onclick="switchLanguage('en', this)">English</button>
+        <button class="language-tab" onclick="switchLanguage('ja', this)">日本語</button>
+    </div>
+
+    <!-- 中文版本 -->
+    <div id="content-zh" class="language-content active">
+        <h1>技术支持</h1>
+        <div class="contact-info">
+            <p>如果您在使用过程中遇到问题，请联系开发者：</p>
+            <p><strong>邮箱：</strong><a href="mailto:test_dreamcard_01@163.com" class="email-link">test_dreamcard_01@163.com</a></p>
+            <p>我们将在收到您的询问后尽快回复。</p>
+        </div>
+    </div>
+
+    <!-- 英文版本 -->
+    <div id="content-en" class="language-content">
+        <h1>Technical Support</h1>
+        <div class="contact-info">
+            <p>If you encounter any issues while using the app, please contact the developer:</p>
+            <p><strong>Email:</strong> <a href="mailto:test_dreamcard_01@163.com" class="email-link">test_dreamcard_01@163.com</a></p>
+            <p>We will respond to your inquiry as soon as possible.</p>
+        </div>
+    </div>
+
+    <!-- 日文版本 -->
+    <div id="content-ja" class="language-content">
+        <h1>テクニカルサポート</h1>
+        <div class="contact-info">
+            <p>アプリの使用中に問題が発生した場合は、開発者までお問い合わせください：</p>
+            <p><strong>メール：</strong><a href="mailto:test_dreamcard_01@163.com" class="email-link">test_dreamcard_01@163.com</a></p>
+            <p>お問い合わせいただいた内容には、できるだけ早くお返事いたします。</p>
+        </div>
+    </div>
+
+    <script>
+        function switchLanguage(lang, button) {
+            // 隐藏所有内容
+            document.querySelectorAll('.language-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // 移除所有标签的active状态
+            document.querySelectorAll('.language-tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // 显示选中的语言内容
+            document.getElementById('content-' + lang).classList.add('active');
+            
+            // 激活对应的标签
+            button.classList.add('active');
+        }
+    </script>
+</body>
+</html>

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>隐私政策</title>
+    <title>隐私政策 | Privacy Policy | プライバシーポリシー</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -13,6 +13,36 @@
             padding: 20px;
             color: #333;
         }
+        .language-tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+        .language-tab {
+            padding: 10px 20px;
+            background: none;
+            border: none;
+            border-bottom: 3px solid transparent;
+            cursor: pointer;
+            font-size: 16px;
+            color: #666;
+            transition: all 0.3s;
+        }
+        .language-tab:hover {
+            color: #3498db;
+        }
+        .language-tab.active {
+            color: #3498db;
+            border-bottom-color: #3498db;
+            font-weight: bold;
+        }
+        .language-content {
+            display: none;
+        }
+        .language-content.active {
+            display: block;
+        }
         h1 {
             color: #2c3e50;
             border-bottom: 2px solid #3498db;
@@ -21,6 +51,10 @@
         h2 {
             color: #34495e;
             margin-top: 30px;
+        }
+        h3 {
+            color: #555;
+            margin-top: 20px;
         }
         .highlight {
             background-color: #f8f9fa;
@@ -37,34 +71,129 @@
     </style>
 </head>
 <body>
-    <h1>隐私政策</h1>
-    
-    <p><strong>生效日期：</strong>2025年10月21日</p>
-    <p><strong>最后更新：</strong>2025年10月21日</p>
-
-    <h2>1. 概述</h2>
-    <p>本隐私政策说明了我们如何收集、使用、存储和保护您的个人信息。我们非常重视您的隐私权，并承诺保护您的个人信息安全。</p>
-
-    <h2>2. 面部数据处理</h2>
-    <div class="highlight">
-        <h3>2.1 面部数据收集</h3>
-        <p><strong>本应用不收集任何面部数据。</strong></p>
-        
-        <h3>2.2 面部数据使用</h3>
-        <p><strong>本应用不使用任何面部数据。</strong></p>
-        
-        <h3>2.3 面部数据分享和存储</h3>
-        <p><strong>本应用不会与任何第三方分享面部数据，也不会存储面部数据。</strong></p>
-        
-        <h3>2.4 面部数据保留期限</h3>
-        <p><strong>本应用不保留任何面部数据。</strong></p>
+    <div class="language-tabs">
+        <button class="language-tab active" onclick="switchLanguage('zh', this)">中文</button>
+        <button class="language-tab" onclick="switchLanguage('en', this)">English</button>
+        <button class="language-tab" onclick="switchLanguage('ja', this)">日本語</button>
     </div>
 
-    <h2>3. 联系我们</h2>
-    <div class="contact-info">
-        <p>如果您对本隐私政策有任何疑问或建议，请通过以下方式联系我们：</p>
-        <p><strong>邮箱：</strong>test_dreamcard_01@163.com</p>
-        <p>我们将在收到您的询问后尽快回复。</p>
+    <!-- 中文版本 -->
+    <div id="content-zh" class="language-content active">
+        <h1>隐私政策</h1>
+        
+        <p><strong>生效日期：</strong>2025年10月21日</p>
+        <p><strong>最后更新：</strong>2025年10月21日</p>
+
+        <h2>1. 概述</h2>
+        <p>本隐私政策说明了我们如何收集、使用、存储和保护您的个人信息。我们非常重视您的隐私权，并承诺保护您的个人信息安全。</p>
+
+        <h2>2. 面部数据处理</h2>
+        <div class="highlight">
+            <h3>2.1 面部数据收集</h3>
+            <p><strong>本应用不收集任何面部数据。</strong></p>
+            
+            <h3>2.2 面部数据使用</h3>
+            <p><strong>本应用不使用任何面部数据。</strong></p>
+            
+            <h3>2.3 面部数据分享和存储</h3>
+            <p><strong>本应用不会与任何第三方分享面部数据，也不会存储面部数据。</strong></p>
+            
+            <h3>2.4 面部数据保留期限</h3>
+            <p><strong>本应用不保留任何面部数据。</strong></p>
+        </div>
+
+        <h2>3. 联系我们</h2>
+        <div class="contact-info">
+            <p>如果您对本隐私政策有任何疑问或建议，请通过以下方式联系我们：</p>
+            <p><strong>邮箱：</strong>test_dreamcard_01@163.com</p>
+            <p>我们将在收到您的询问后尽快回复。</p>
+        </div>
     </div>
+
+    <!-- 英文版本 -->
+    <div id="content-en" class="language-content">
+        <h1>Privacy Policy</h1>
+        
+        <p><strong>Effective Date:</strong> October 21, 2025</p>
+        <p><strong>Last Updated:</strong> October 21, 2025</p>
+
+        <h2>1. Overview</h2>
+        <p>This privacy policy explains how we collect, use, store, and protect your personal information. We value your privacy rights and are committed to protecting the security of your personal information.</p>
+
+        <h2>2. Face Data Processing</h2>
+        <div class="highlight">
+            <h3>2.1 Face Data Collection</h3>
+            <p><strong>This app does not collect any face data.</strong></p>
+            
+            <h3>2.2 Face Data Use</h3>
+            <p><strong>This app does not use any face data.</strong></p>
+            
+            <h3>2.3 Face Data Sharing and Storage</h3>
+            <p><strong>This app does not share face data with any third parties, nor does it store face data.</strong></p>
+            
+            <h3>2.4 Face Data Retention</h3>
+            <p><strong>This app does not retain any face data.</strong></p>
+        </div>
+
+        <h2>3. Contact Us</h2>
+        <div class="contact-info">
+            <p>If you have any questions or suggestions regarding this privacy policy, please contact us at:</p>
+            <p><strong>Email:</strong> test_dreamcard_01@163.com</p>
+            <p>We will respond to your inquiry as soon as possible.</p>
+        </div>
+    </div>
+
+    <!-- 日文版本 -->
+    <div id="content-ja" class="language-content">
+        <h1>プライバシーポリシー</h1>
+        
+        <p><strong>発効日：</strong>2025年10月21日</p>
+        <p><strong>最終更新：</strong>2025年10月21日</p>
+
+        <h2>1. 概要</h2>
+        <p>本プライバシーポリシーは、当社がお客様の個人情報をどのように収集、使用、保存、保護するかを説明しています。当社はお客様のプライバシー権を重視し、お客様の個人情報のセキュリティを保護することをお約束します。</p>
+
+        <h2>2. 顔データの処理</h2>
+        <div class="highlight">
+            <h3>2.1 顔データの収集</h3>
+            <p><strong>本アプリは顔データを一切収集しません。</strong></p>
+            
+            <h3>2.2 顔データの使用</h3>
+            <p><strong>本アプリは顔データを一切使用しません。</strong></p>
+            
+            <h3>2.3 顔データの共有と保存</h3>
+            <p><strong>本アプリは第三者と顔データを共有せず、顔データを保存することもありません。</strong></p>
+            
+            <h3>2.4 顔データの保持期間</h3>
+            <p><strong>本アプリは顔データを一切保持しません。</strong></p>
+        </div>
+
+        <h2>3. お問い合わせ</h2>
+        <div class="contact-info">
+            <p>本プライバシーポリシーに関するご質問やご提案がございましたら、以下の方法でお問い合わせください：</p>
+            <p><strong>メール：</strong>test_dreamcard_01@163.com</p>
+            <p>お問い合わせいただいた内容には、できるだけ早くお返事いたします。</p>
+        </div>
+    </div>
+
+    <script>
+        function switchLanguage(lang, button) {
+            // 隐藏所有内容
+            document.querySelectorAll('.language-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // 移除所有标签的active状态
+            document.querySelectorAll('.language-tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // 显示选中的语言内容
+            document.getElementById('content-' + lang).classList.add('active');
+            
+            // 激活对应的标签
+            button.classList.add('active');
+        }
+    </script>
 </body>
 </html>
